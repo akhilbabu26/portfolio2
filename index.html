@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhil_babu/portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="container">
+    <div id="navDiv">
+      <!-- Hamburger button -->
+      <button id="menuBtn" class="menu-btn">
+        <i class="fa fa-bars"></i>
+      </button>
+
+      <!-- Navigation -->
+      <ul id="navul">
+        <li><a href="#bag3">About</a></li>
+        <li><a href="#bag2">Profile</a></li>
+        <li><a href="#bag4">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Profile Section -->
+  <div class="container2" id="bag2">
+    <div class="aboutDiv">
+      <h3>I'M Akhil Babu</h3>
+      <h4>Golang Developer</h4>
+    </div>
+    <div class="imgDiv">
+      <img src="img/IMG_20240630_210200_463.jpg" width="300px" alt="">
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="aboutdiv2" id="bag3">
+    <div>
+      <dl>
+        <dt class="dt">About Me:</dt>
+        <dd>
+          With a solid foundation in Go’s simplicity and power, I leverage its concurrency model (goroutines & channels) to design solutions that are both fast and maintainable. I have hands-on experience with RESTful APIs, microservices, databases (SQL & NoSQL), and containerization (Docker, Kubernetes).
+        </dd>
+      </dl>
+    </div> 
+  </div>
+
+  <!-- Skills -->
+  <div class="skillsdiv">
+    <div id="imgsdiv">
+      <div class="h1div"><h1>Skills</h1></div>
+      <div id="images">
+        <div><a href=""><img src="img/go2.jpg" alt="" class="skillimg"></a></div>
+        <div><a href=""><img src="img/jsimg.jpg" alt="" class="skillimg"></a></div>
+        <div><a href=""><img src="img/css.jpg" alt="" class="skillimg"></a></div>
+        <div><a href=""><img src="img/html.jpg" alt="" class="skillimg"></a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div>
+    <div class="contactDiv1" id="bag4">
+      <div class="contactInfo">
+        <div><h1 style="color: rgb(244, 204, 130);">Contact Me</h1></div>
+        <div class="contactInfo2">
+          <span>
+            <a href="mailto:thisisakhil2001@gmail.com" style="color: rgb(255, 255, 255);">
+              <i class="fa-solid fa-envelope fa-beat" style="color: #FFD43B;"></i> thisisakhil2001@gmail.com
+            </a>
+          </span>
+          <span>
+            <a href="tel:+918590223885" style="color: rgb(255, 255, 255);">
+              <i class="fa-solid fa-phone fa-shake" style="color: #FFD43B;"></i> +918590223885
+            </a>
+          </span>
+          <span id="span3">
+            <a href="https://maps.app.goo.gl/qD56RPadzi1YxRDBA" style="color: rgb(255, 255, 255);">
+              <i class="fa-solid fa-location-dot fa-bounce" style="color: #FFD43B;"></i> Pulpally, Kerala 673579
+            </a>
+          </span>                    
+        </div>
+
+        <div class="mail">
+          <label for="name">Your Name</label><br>
+          <input type="text" id="name" placeholder="Enter your name" required><br>
+
+          <label for="gmail">Your Email</label><br>
+          <input type="email" id="gmail" placeholder="Enter your email" required><br>
+
+          <label for="message">Your Message</label><br>
+          <textarea name="message" id="message" placeholder="Write your message" rows="6" cols="68" required autocomplete="off"></textarea><br>
+
+          <button type="submit">Send Message</button>
+        </div>
+
+        <div>
+          <span><a href=""><i class="fa-brands fa-whatsapp fa-bounce" style="color: #19d21c;"></i></a></span>
+          <span><a href=""><i class="fa-brands fa-facebook fa-flip" style="color: #2859af;"></i></a></span>
+          <span><a href=""><i class="fa-brands fa-twitter fa-shake" style="color: #2b6bda;"></i></a></span>
+          <span><a href="#"><i class="fa-brands fa-linkedin fa-shake" style="color: #3267c3;"></i></a></span>
+          <span><a href=""><i class="fa-brands fa-instagram fa-bounce" style="color: #bf4a7d;"></i></a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navUl = document.getElementById("navul");
+
+    menuBtn.addEventListener("click", () => {
+      navUl.classList.toggle("active");
+    });
+
+    navUl.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navUl.classList.remove("active");
+      });
+    });
+  </script>
+</body>
+</html>
